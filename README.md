@@ -38,7 +38,7 @@ All examples are built around the same **streaming-platform project** as the res
 | # | Folder | Video topic | What you'll learn | Status |
 |:-:|---|---|---|:-:|
 | 1 | `Part_2_1_Expressions_Computations` | **How Java evaluates an expression** | Operators and operands, unary / binary / ternary, precedence, parentheses, evaluation direction | ✅ |
-| 2 | `Part_2_2_Expressions_Computations` | **Flipping, negating and counting by one** | `!`, `~`, `-`, `++` and `--`, prefix vs postfix | 🔜 |
+| 2 | `Part_2_2_Expressions_Computations` | **Flipping, negating and counting by one** | `!`, `~`, `-`, `++` and `--`, prefix vs postfix | ✅ |
 | 3 | `Part_2_3_Expressions_Computations` | **Arithmetic, remainders and hidden type promotions** | `+ - * / %`, precedence, parentheses, integer division, the four numeric promotion rules | 🔜 |
 | 4 | `Part_2_4_Expressions_Computations` | **Assignment operators** | Coming soon | 🔜 |
 | 5 | `Part_2_5_Expressions_Computations` | **Comparison operators** | Coming soon | 🔜 |
