@@ -43,7 +43,7 @@ All examples are built around the same **streaming-platform project** as the res
 | 4 | `Part_2_4_Expressions_Computations` | **Casting, overflow and shortcut assignments** | `=`, widening vs narrowing, `(type)` casts, overflow, literals vs variables, `+= -= *= /=` and their hidden cast | ✅ |
 | 5 | `Part_2_5_Expressions_Computations` | **Asking Java true or false questions** | `==` and `!=` on primitives and references, `< <= > >=`, `instanceof`, `& \| ^`, short-circuit `&&` and `\|\|` | ✅ |
 | 6 | `Part_2_6_Expressions_Computations` | **Picking one of two values in a single line** | `? :`, a boolean condition and two values, chained ternaries, mixed types, parentheses with concatenation, only one branch evaluated | ✅ |
-| 7 | NO LABS (see the video) | **Chapter Review & Practice Questions** | Summary, exam essentials and OCP-style practice questions | 🔜 |
+| 7 | NO LABS (see the video) | **Chapter Review & Practice Questions** | Summary, exam essentials and OCP-style practice questions | ✅ |
 
 > ✅ Available · 🔜 Coming soon — the repo is updated as new videos are released.
 
@@ -111,7 +111,7 @@ This repository is **Part 2** of a complete Java SE 17 course. Each part has its
 | Part | Topic | Status |
 |:-:|---|:-:|
 | 1 | [Java Fundamentals / Core Syntax](https://github.com/adcwithmounir/Java17_Part_1_Fundamentals_Core_Syntax) | ✅ |
-| 2 | [Expressions & Computations](https://github.com/adcwithmounir/Java17_Part_2_Expressions_Computations) | 🚧 |
+| 2 | [Expressions & Computations](https://github.com/adcwithmounir/Java17_Part_2_Expressions_Computations) | ✅ |
 | 3 | Control Flow & Conditionals | 🔜 |
 | 4 | Essential Java Libraries | 🔜 |
 | 5 | Functions & Parameters | 🔜 |
