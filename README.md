@@ -42,7 +42,7 @@ All examples are built around the same **streaming-platform project** as the res
 | 3 | `Part_2_3_Expressions_Computations` | **Arithmetic, remainders and hidden type promotions** | `+ - * / %`, precedence, parentheses, integer division, the four numeric promotion rules | ✅ |
 | 4 | `Part_2_4_Expressions_Computations` | **Casting, overflow and shortcut assignments** | `=`, widening vs narrowing, `(type)` casts, overflow, literals vs variables, `+= -= *= /=` and their hidden cast | ✅ |
 | 5 | `Part_2_5_Expressions_Computations` | **Asking Java true or false questions** | `==` and `!=` on primitives and references, `< <= > >=`, `instanceof`, `& \| ^`, short-circuit `&&` and `\|\|` | ✅ |
-| 6 | `Part_2_6_Expressions_Computations` | **The ternary operator** | Coming soon | 🔜 |
+| 6 | `Part_2_6_Expressions_Computations` | **Picking one of two values in a single line** | `? :`, a boolean condition and two values, chained ternaries, mixed types, parentheses with concatenation, only one branch evaluated | ✅ |
 | 7 | NO LABS (see the video) | **Chapter Review & Practice Questions** | Summary, exam essentials and OCP-style practice questions | 🔜 |
 
 > ✅ Available · 🔜 Coming soon — the repo is updated as new videos are released.
